@@ -8,16 +8,39 @@ DOCUMIND is an intelligent document management platform designed to bring docume
 It aims to help organisations manage business documents more efficiently, improve document accessibility, organise approval processes and extract useful information from their document repositories.
 
 ---
+## Product Screenshots
 
-## Product Overview
+The following screenshots illustrate the DOCUMIND interface and its key product areas. All displayed records are illustrative demo data.
 
-DOCUMIND brings together document repository management, document categorisation, upload workflows, approval visibility and an AI-assisted document interaction interface.
+### 1. Dashboard
+![DOCUMIND Dashboard](Screenshot%202026-12-25%20050759.png)
 
-The platform is designed around a centralised document workspace where users can organise, access and manage documents throughout their business workflows.
+### 2. Document Overview
+![Document Overview](Screenshot%202026-12-25%20050817.png)
 
-## Application Screenshots
+### 3. Recent Documents
+![Recent Documents](Screenshot%202026-12-25%20050832.png)
 
-The following screenshots show selected application interfaces and portfolio demonstration data.
+### 4. Document Repository
+![Document Repository](Screenshot%202026-12-25%20050851.png)
+
+### 5. Document Upload
+![Document Upload](Screenshot%202026-12-25%20050907.png)
+
+### 6. Document Status
+![Document Status](Screenshot%202026-12-25%20050933.png)
+
+### 7. Document Categories
+![Document Categories](Screenshot%202026-12-25%20050948.png)
+
+### 8. Ask AI
+![DOCUMIND Ask AI](Screenshot%202026-12-25%20051005.png)
+
+### 9. AI Document Query
+![AI Document Query](Screenshot%202026-12-25%20051018.png)
+
+### 10. Application Navigation
+![DOCUMIND Application Navigation](Screenshot%202026-12-25%20051035.png)
 
 ### 1. Dashboard
 
