@@ -1,148 +1,160 @@
 # DOCUMIND
+### Intelligent Document Management & Processing Platform
 
-### Intelligent Document Management & AI Processing Platform
+**Understand. Organise. Process. Retrieve.**
 
-**Transforming documents into structured, searchable and actionable information.**
+DOCUMIND is an intelligent document management platform designed to bring document storage, classification, processing, workflow management and AI-assisted document understanding into one unified workspace.
 
-DOCUMIND is an intelligent document management and processing platform designed to help organisations manage, understand, extract, organise and work with information contained in documents through a unified application.
-
-The platform brings together document organisation, content extraction, document intelligence, information retrieval and structured processing workflows.
-
----
-
-## Project Overview
-
-Organisations handle large volumes of documents across different formats, departments and business processes. Finding relevant information, extracting meaningful content and maintaining an organised document repository can become time-consuming and difficult to manage.
-
-DOCUMIND is designed to simplify these activities through a unified document intelligence environment.
-
-The application focuses on document management, content understanding, information extraction and intelligent document workflows.
-
-## Key Capabilities
-
-### 1. Intelligent Document Management
-- Centralised document organisation
-- Document categorisation and classification
-- Structured document management workflows
-- Document metadata management
-- Document search and retrieval
-
-### 2. Document Processing
-- Document ingestion and processing workflows
-- Text extraction and content processing
-- Structured information extraction
-- Document format handling
-- Processing status and workflow visibility
-
-### 3. AI Document Intelligence
-- Document content understanding
-- Context-aware information retrieval
-- Document summarisation workflows
-- Intelligent content analysis
-- Extraction assistance and structured outputs
-
-### 4. Search and Information Retrieval
-- Document discovery
-- Content-based retrieval
-- Metadata-driven search
-- Contextual information access
-
-### 5. Workflow and Productivity
-- Document processing workflows
-- Organised information access
-- Processing status visibility
-- Structured document handling
+It aims to help organisations manage business documents more efficiently, improve document accessibility, organise approval processes and extract useful information from their document repositories.
 
 ---
 
-## Product Screenshots
+## Product Overview
 
-Selected screenshots of the DOCUMIND application will be presented here.
+DOCUMIND brings together document repository management, document categorisation, upload workflows, approval visibility and an AI-assisted document interaction interface.
+
+The platform is designed around a centralised document workspace where users can organise, access and manage documents throughout their business workflows.
+
+## Application Screenshots
+
+The following screenshots show selected application interfaces and portfolio demonstration data.
+
+### 1. Dashboard
+
+An overview of document activity, repository statistics, approval status, document categories and recent activity.
+
+![DOCUMIND Dashboard](Screenshot%202026-12-25%20050759.png)
+
+### 2. Document Categories and Activity
+
+A category-based view of document distribution alongside recent workspace activity.
+
+![Document Categories and Activity](Screenshot%202026-12-25%20050817.png)
+
+### 3. Recently Updated Documents
+
+A consolidated view of recently updated documents, including their categories, statuses and update information.
+
+![Recently Updated Documents](Screenshot%202026-12-25%20050832.png)
+
+### 4. Document Repository
+
+The central document repository, with document listings, ownership information, categories, status indicators and filtering options.
+
+![Document Repository](Screenshot%202026-12-25%20050851.png)
+
+### 5. Document Upload
+
+A document upload interface with title, description, category selection and tags. The interface is designed to support document ingestion and subsequent processing.
+
+![Document Upload](Screenshot%202026-12-25%20050907.png)
+
+### 6. Document Status Filtering
+
+A filtering interface for viewing documents by workflow status, including Draft, Pending, Approved, Rejected and Archived.
+
+![Document Status Filtering](Screenshot%202026-12-25%20050933.png)
+
+### 7. Document Category Filtering
+
+Category-based filtering to help users narrow down documents by type.
+
+![Document Category Filtering](Screenshot%202026-12-25%20050948.png)
+
+### 8. Ask AI
+
+An AI-assisted document interaction interface designed to let users ask questions about documents in their workspace.
+
+![DOCUMIND Ask AI](Screenshot%202026-12-25%20051005.png)
+
+### 9. Document-Specific AI Queries
+
+The interface also provides a document selection option, allowing users to scope a question to a particular document.
+
+![Document-Specific AI Queries](Screenshot%202026-12-25%20051018.png)
+
+### 10. Application Navigation
+
+The workspace navigation brings together document management, AI interaction, contracts, search, approvals, workflow design, processing, security, audit trail and administration sections.
+
+![DOCUMIND Application Navigation](Screenshot%202026-12-25%20051035.png)
 
 ---
 
-## Application Architecture
+## Key Product Areas
 
-DOCUMIND has been developed as a modular application, separating its user interface, backend services, document processing workflows and intelligence capabilities.
+| Product area | Purpose |
+|---|---|
+| Dashboard | Document activity and workspace overview |
+| Document Repository | Centralised document organisation and access |
+| Document Upload | Document ingestion and classification inputs |
+| Document Categories | Classification and organisation by document type |
+| Search | Document discovery and retrieval |
+| Ask AI | AI-assisted document interaction interface |
+| Contracts | Contract-related document workflows |
+| Approvals | Document approval workflow interface |
+| Workflow Designer | Workflow configuration interface |
+| Processing | Document processing workspace |
+| Security | Security-related administration interface |
+| Audit Trail | Activity and audit visibility |
+| Administration | Workspace administration |
 
-The detailed technology stack and architecture will be documented here based on the verified implementation.
+*The listed areas describe the product's interface and intended functional areas; their production availability and integrations are subject to further validation.*
 
 ---
+
+## Product Design Objectives
+
+DOCUMIND is designed around the following objectives:
+
+- Centralise business documents in an organised workspace.
+- Make document discovery and retrieval easier.
+- Support document categorisation and metadata organisation.
+- Provide visibility into document status and approval activity.
+- Bring document-related workflows into one application.
+- Introduce AI-assisted interaction with stored documents.
+- Support a structured approach to document governance and administration.
 
 ## Development Approach
 
-DOCUMIND was developed using an AI-assisted application development approach.
+DOCUMIND was developed through AI-assisted application development, combining product planning, interface design, application architecture, implementation and integration work.
 
-The development process involved:
+The development approach focuses on translating business requirements into connected application workflows rather than treating document management as a standalone file-storage interface.
 
-- Product conceptualisation and requirements definition
-- Application architecture and workflow planning
-- Frontend and backend development
-- Integration of application components
-- Functional testing and debugging
-- Iterative product refinement
+## Development & Deployment Status
 
----
+This repository is a public portfolio showcase.
 
-## Development and Deployment Status
+- Selected application interfaces are presented through screenshots.
+- Screenshots contain illustrative demonstration data.
+- The repository is not the complete proprietary application source code.
+- Screenshots demonstrate interface design, not independent verification of every feature.
+- A public production deployment and live service are not represented by this showcase.
 
-DOCUMIND is presented as a locally developed application.
+## Technology & Architecture
 
-Production infrastructure, deployment, external service connectivity and independent validation will be documented according to their actual implementation status.
+DOCUMIND is an application-development project involving a frontend, backend and document-processing-oriented workflows.
 
-This repository does not represent a live production service or public demo unless explicitly stated.
-
----
-
-## Development Roadmap
-
-Potential next-stage development areas include:
-
-1. Production infrastructure configuration
-2. Cloud deployment
-3. Production-grade document storage
-4. Further document processing and intelligence validation
-5. Security and access-control assessment
-6. Performance and scalability testing
-7. Monitoring and operational readiness
-8. Controlled pilot programmes and customer validation
-
----
-
-## About This Repository
-
-This is the public portfolio showcase repository for DOCUMIND.
-
-It presents selected product capabilities, application interfaces and development information.
-
-The complete proprietary implementation, source code, internal business logic and associated technical materials are maintained separately in a private repository.
-
-This public repository does not contain the complete application source code.
-
----
+Detailed implementation information is intentionally not published in this showcase repository. The complete implementation is maintained separately.
 
 ## Intellectual Property
 
-DOCUMIND, including its product concept, application architecture, workflows, source code, business logic, designs and associated materials, is proprietary intellectual property.
+DOCUMIND and its associated product concepts, designs, implementation, architecture and proprietary materials are the intellectual property of their respective owner.
 
-**Copyright © Iqbal Ahmed Khan. All rights reserved.**
+**Copyright © 2026 Iqbal Ahmed Khan. All rights reserved.**
 
-No permission is granted to copy, reproduce, redistribute, modify, commercially exploit or create derivative works from proprietary materials without prior written authorisation from the rights holder.
+This repository is provided for portfolio and demonstration purposes. No permission is granted to copy, redistribute, modify or commercially use proprietary materials without written authorisation.
 
 ---
 
 ## Project Information
 
-| Detail | Information |
-|---|---|
-| Project | DOCUMIND |
-| Category | Intelligent Document Management |
-| Product Type | AI-assisted document processing platform |
-| Development | Locally developed application |
-| Deployment | To be verified |
-| Project Creator | Iqbal Ahmed Khan |
-| Repository | Public portfolio showcase |
+**Project:** DOCUMIND  
+**Category:** Intelligent Document Management  
+**Domain:** Document Management, Document Processing and AI-assisted Information Retrieval  
+**Repository:** Public Portfolio Showcase  
+**Creator:** Iqbal Ahmed Khan
 
 ---
 
-**DOCUMIND — Making document information more accessible, organised and intelligent.**
+*DOCUMIND — Bringing documents, intelligence and workflows together in one workspace.*
